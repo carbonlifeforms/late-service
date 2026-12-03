@@ -1,7 +1,7 @@
 title = "Late Service"
 author = "SiteMill"
 source = "https://github.com/carbonlifeforms/late-service"
-release = "v1.0.0"
+release = "v1.0.1"
 order = 29
 tags = ["room"]
 screenshots = ["screenshots/home.jpg"]

@@ -1,0 +1,11 @@
+title = "Late Service"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/late-service"
+release = "v1.0.0"
+order = 29
+tags = ["room"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+A room that serves one menu. The supper, the room, and a note from the kitchen.
+"""

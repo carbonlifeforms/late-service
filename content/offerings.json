@@ -1,0 +1,42 @@
+{
+  "collections": {
+    "offerings": [
+      {
+        "id": "broth",
+        "values": {
+          "title": "Broth",
+          "slug": "broth",
+          "band": "Supper",
+          "position": "01",
+          "note": "A bowl, and bread.",
+          "price": "Six pounds",
+          "status": "published"
+        }
+      },
+      {
+        "id": "fish",
+        "values": {
+          "title": "Fish",
+          "slug": "fish",
+          "band": "Supper",
+          "position": "02",
+          "note": "Whatever came in. One way of cooking it.",
+          "price": "Fourteen pounds",
+          "status": "published"
+        }
+      },
+      {
+        "id": "pudding",
+        "values": {
+          "title": "Pudding",
+          "slug": "pudding",
+          "band": "Supper",
+          "position": "03",
+          "note": "The same pudding all month.",
+          "price": "Five pounds",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

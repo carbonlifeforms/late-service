@@ -1,0 +1,16 @@
+{
+  "singletons": {
+    "home": {
+      "id": "singleton",
+      "values": {
+        "name": "Late Service",
+        "line": "One sitting. The menu is the menu.",
+        "hero": {
+          "path": "media/a5/a5f47f7a85858d15f12c4039cbf0de3defe1b923bd57cd8db2191117d03e8f6c.jpg",
+          "alt": "Broth, bread, and a spoon."
+        },
+        "note": "The kitchen writes the fish up when it arrives. If you need to know before you come, come early and look."
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $offers := .Site.Plugins.offerings.offerings }}
+<section class="menu">
+  <header>
+    {{ with $home.hero }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+    <div>
+      <h1>{{ $home.name }}</h1>
+      <p>{{ $home.line }}</p>
+    </div>
+  </header>
+  <ol>
+    {{ range $offers }}
+    <li>
+      <a href="{{ .url }}">{{ .title }}</a>
+      <span>{{ .price }}</span>
+      <p>{{ .note }}</p>
+    </li>
+    {{ end }}
+  </ol>
+</section>
